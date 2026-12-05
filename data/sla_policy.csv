@@ -1,0 +1,5 @@
+priority,resolution_hours,first_response_hours
+P1,4,0.5
+P2,8,1.0
+P3,24,4.0
+P4,72,8.0
