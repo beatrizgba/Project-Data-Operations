@@ -47,3 +47,6 @@ timesheet        1 row = 1 technician on 1 day
 9 tickets + sla_policy
 10 tickets + equipment
 
+what you checked;
+how many cases you found;
+what you decided to do, and why.
