@@ -1,0 +1,15 @@
+problem,cases,decision,reason
+Duplicate tickets,2,Remove duplicates,Prevent double counting
+Invalid equipment IDs,3,Replace with UNKNOWN,Preserve ticket information
+Lowercase priorities,4,Convert to uppercase,Standardize SLA categories
+Invalid closure dates,3,Flag records,Prevent incorrect duration metrics
+Invalid response dates,4,Flag records,Prevent incorrect response metrics
+Missing closure dates,4,Keep missing values,Unresolved tickets
+Missing first response,6,Keep missing values,Actual response time is unknown
+Missing termination dates,16,Keep missing values,Active technicians
+Invalid shifts,0,Review if present,Invalid shift category
+Invalid equipment types,0,Review if present,Invalid equipment category
+Invalid failure types,0,Review if present,Invalid failure category
+Invalid equipment models,0,Review if present,Model and equipment type mismatch
+Invalid cities,0,Review if present,Invalid city category
+Tickets without attendance,32,Investigate,Potential operational inconsistency
